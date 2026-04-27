@@ -1,0 +1,19 @@
+{
+  "name": "decentrafund",
+  "version": "1.0.0",
+  "description": "Decentralized Donation & Fundraising Platform",
+  "scripts": {
+    "node": "npx hardhat node",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "compile": "npx hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "web3": "^4.16.0"
+  }
+}

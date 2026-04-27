@@ -1,0 +1,21 @@
+# Environment — NEVER commit secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+cache/
+artifacts/
+
+# MongoDB
+*.db
+
+# Generated
+backend/contract_info.json
+frontend/js/contract_info.json
+frontend/js/artifacts/
